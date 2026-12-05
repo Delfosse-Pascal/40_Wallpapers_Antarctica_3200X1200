@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>♪ Lecteur — Atelier</title>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<style>
+:root{--noir:#0d0d0d;--sepia:#704214;--gris:#4a4a4a;--jaune:#f5c542;--creme:#f4ecd8;--ombre:rgba(0,0,0,.55);--bg:var(--noir);--fg:var(--jaune);--accent:var(--jaune);--card:#1a1612}
+html[data-theme="light"]{--bg:var(--creme);--fg:var(--noir);--accent:var(--sepia);--card:#fff8e7}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font,'Pinyon Script','Lucida Handwriting','Brush Script MT',cursive);transition:.4s}
+body{background-image:repeating-linear-gradient(0deg,transparent 0 14px,rgba(245,197,66,.05) 14px 15px),radial-gradient(circle at 50% 0%,rgba(245,197,66,.15),transparent 60%);min-height:100vh;padding:1rem;display:flex;flex-direction:column;gap:.8rem}
+.barre{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.4rem;border-bottom:1px solid var(--accent)}
+.barre h1{margin:0;font-size:1.5rem;color:var(--accent)}
+.barre button{font-family:inherit;font-size:.9rem;padding:.35rem .7rem;border:1px solid var(--accent);background:var(--bg);color:var(--fg);cursor:pointer;border-radius:5px}
+.barre button:hover{background:var(--accent);color:var(--bg)}
+.now{background:var(--card);border:2px solid var(--accent);border-radius:10px;padding:1rem;text-align:center;box-shadow:0 4px 14px var(--ombre)}
+.now .ttl{font-family:Georgia,serif;font-size:1.1rem;font-weight:bold;color:var(--accent);min-height:1.4em;word-break:break-all}
+.now .meta{font-family:Consolas,monospace;font-size:.78rem;opacity:.7;margin-top:.3rem}
+audio{width:100%;margin-top:.5rem}
+.liste{display:flex;flex-direction:column;gap:.4rem;overflow-y:auto;max-height:60vh;padding:.3rem;border:1px dashed var(--accent);border-radius:6px}
+.piste{padding:.5rem .7rem;background:var(--card);border:1px solid var(--accent);border-radius:5px;cursor:pointer;font-family:Georgia,serif;font-size:.95rem;display:flex;justify-content:space-between;align-items:center;gap:.5rem;transition:.2s}
+.piste:hover{background:var(--accent);color:var(--bg)}
+.piste.cur{background:var(--accent);color:var(--bg);font-weight:bold}
+.piste .sz{font-family:Consolas,monospace;font-size:.75rem;opacity:.8}
+.note{font-family:Georgia,serif;font-size:.78rem;opacity:.7;text-align:center;font-style:italic}
+</style>
+</head>
+<body>
+<div class="barre">
+  <h1>♪ Lecteur</h1>
+  <button onclick="toggleTheme()" id="btnTheme">☀ Clair</button>
+</div>
+
+<div class="now">
+  <div class="ttl" id="ttl">— sélectionnez une piste —</div>
+  <div class="meta" id="metaNow"></div>
+  <audio id="player" controls preload="none"></audio>
+</div>
+
+<div class="liste" id="liste"></div>
+
+<p class="note">Fenêtre dédiée. Restez ici pour que la musique continue lors de votre navigation sur le site.</p>
+
+<script>
+const pistes=[
+  {n:"Musique (1).mp3",s:"739,6 Kio"},
+  {n:"Musique (2).mp3",s:"8,43 Mio"},
+  {n:"Musique (3).mp3",s:"7,70 Mio"},
+  {n:"Musique (4).mp3",s:"4,30 Mio"},
+  {n:"Musique (5).mp3",s:"10,76 Mio"},
+  {n:"Musique (6).mp3",s:"2,19 Mio"},
+  {n:"Musique (7).mp3",s:"14,61 Mio"}
+];
+const liste=document.getElementById('liste'),player=document.getElementById('player'),ttl=document.getElementById('ttl'),metaNow=document.getElementById('metaNow');
+let cur=-1;
+function render(){liste.innerHTML='';pistes.forEach((p,i)=>{const d=document.createElement('div');d.className='piste'+(i===cur?' cur':'');d.innerHTML='<span>'+(i+1)+'. '+p.n+'</span><span class="sz">'+p.s+'</span>';d.onclick=()=>lire(i);liste.appendChild(d)})}
+function lire(i){cur=i;const p=pistes[i];player.src=encodeURI(p.n);ttl.textContent=p.n;metaNow.textContent='Piste '+(i+1)+'/'+pistes.length+' · '+p.s;player.play();render()}
+player.addEventListener('ended',()=>{if(cur<pistes.length-1)lire(cur+1)});
+render();
+
+function toggleTheme(){const c=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';document.documentElement.setAttribute('data-theme',c);localStorage.setItem('themeLecteur',c);document.getElementById('btnTheme').textContent=c==='light'?'☾ Sombre':'☀ Clair'}
+(function(){const t=localStorage.getItem('themeLecteur')||'dark';document.documentElement.setAttribute('data-theme',t);document.getElementById('btnTheme').textContent=t==='light'?'☾ Sombre':'☀ Clair'})();
+</script>
+</body>
+</html>

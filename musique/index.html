@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Musique — Atelier sonore</title>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<style>
+:root{--noir:#0d0d0d;--sepia:#704214;--gris:#4a4a4a;--jaune:#f5c542;--creme:#f4ecd8;--ombre:rgba(0,0,0,.45);--bg:var(--creme);--fg:var(--noir);--accent:var(--sepia);--card:#fff8e7}
+html[data-theme="dark"]{--bg:var(--noir);--fg:var(--jaune);--accent:var(--jaune);--card:#1a1612}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font,'Pinyon Script','Lucida Handwriting','Brush Script MT',cursive);transition:.4s}
+body{
+  background-image:
+    repeating-linear-gradient(90deg,transparent 0 12px,rgba(112,66,20,.07) 12px 13px),
+    radial-gradient(ellipse at top,rgba(245,197,66,.1),transparent 60%);
+  min-height:100vh
+}
+.social-menu{display:flex;justify-content:center;padding:.6rem;background:linear-gradient(90deg,var(--noir),var(--sepia),var(--noir));border-bottom:1px solid var(--jaune)}
+.social-menu ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;justify-content:center}
+.social-menu a{color:var(--jaune);text-decoration:none;font-family:Georgia,serif;font-size:.95rem;text-transform:uppercase;letter-spacing:.05em}
+.social-menu a:hover{text-shadow:0 0 8px var(--jaune)}
+header{min-height:6px;background:linear-gradient(180deg,rgba(245,197,66,.15),transparent)}
+.toolbar{display:flex;justify-content:center;align-items:center;gap:.6rem;padding:.7rem;background:var(--card);border-bottom:2px solid var(--accent);position:sticky;top:0;z-index:50;flex-wrap:nowrap;overflow-x:auto}
+.toolbar button,.toolbar select{font-family:inherit;font-size:1rem;padding:.5rem 1rem;border:1px solid var(--accent);background:var(--bg);color:var(--fg);cursor:pointer;border-radius:6px;white-space:nowrap}
+.toolbar button:hover{background:var(--accent);color:var(--bg)}
+.btn-musique{background:linear-gradient(90deg,#ff4d4d,#ff9a3c,#f5c542,#5fd35f,#3aa6ff,#9b59ff,#ff4dd2);background-size:300% 100%;animation:gf 6s linear infinite;color:#000;font-weight:bold;border:none}
+@keyframes gf{0%{background-position:0 0}100%{background-position:300% 0}}
+h1{text-align:center;font-size:2.6rem;color:var(--accent);margin:1.2rem 0 .3rem}
+.intro{max-width:840px;margin:0 auto 1.5rem;padding:1rem 1.5rem;text-align:center;font-family:Georgia,serif;line-height:1.6;background:var(--card);border-left:6px solid var(--accent);border-right:6px solid var(--accent)}
+.intro a{color:var(--accent);font-weight:bold}
+.cta{text-align:center;margin:1.5rem 0}
+.cta button{font-family:inherit;font-size:1.4rem;padding:1rem 2.5rem;border:none;border-radius:10px;cursor:pointer;background:linear-gradient(90deg,#ff4d4d,#ff9a3c,#f5c542,#5fd35f,#3aa6ff,#9b59ff,#ff4dd2);background-size:300% 100%;animation:gf 6s linear infinite;color:#000;font-weight:bold;box-shadow:0 6px 20px var(--ombre)}
+.cta button:hover{transform:scale(1.05)}
+.liste{max-width:900px;margin:0 auto;padding:1rem 1.5rem 2rem;display:grid;gap:.8rem}
+.morceau{background:var(--card);border:1px solid var(--accent);padding:1rem;display:flex;flex-direction:column;gap:.5rem;border-radius:6px;transition:.3s;box-shadow:0 2px 6px var(--ombre)}
+.morceau:hover{transform:translateX(4px);border-color:var(--jaune)}
+.morceau .titre{font-family:Georgia,serif;font-size:1.1rem;color:var(--accent);font-weight:bold;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.morceau .meta{font-family:Consolas,monospace;font-size:.85rem;opacity:.75}
+.morceau audio{width:100%;margin-top:.3rem}
+footer{text-align:center;padding:1rem;color:var(--gris);font-family:Georgia,serif;font-size:.85rem;border-top:1px dashed var(--accent);margin-top:1rem}
+</style>
+</head>
+<body>
+<nav class="social-menu">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">YouTube</a></li>
+  </ul>
+</nav>
+<header></header>
+<div class="toolbar">
+  <button class="btn-musique" onclick="ouvrirLecteur()">♪ Musique</button>
+  <select id="selPolice" onchange="setPolice(this.value)">
+    <option value="calli">Calligraphique</option>
+    <option value="serif">Serif</option>
+    <option value="sans">Sans-Serif</option>
+    <option value="mono">Monospace</option>
+    <option value="gothique">Gothique</option>
+  </select>
+  <button onclick="location.href='../index.html'">⌂ Accueil</button>
+  <button onclick="toggleTheme()" id="btnTheme">☾ Mode</button>
+</div>
+
+<h1>Atelier sonore · 7 morceaux</h1>
+<p class="intro">
+  Sept pistes MP3, lecture sur place ou via le <strong>lecteur indépendant</strong> qui suit votre navigation
+  d'une page à l'autre sans interruption. Aucune lecture automatique.
+</p>
+
+<div class="cta">
+  <button onclick="ouvrirLecteur()">♪ Ouvrir le lecteur dans une fenêtre dédiée ♪</button>
+</div>
+
+<section class="liste">
+  <article class="morceau">
+    <div class="titre"><span>Musique (1).mp3</span><span class="meta">739,6 Kio</span></div>
+    <audio controls preload="none" src="Musique%20(1).mp3"></audio>
+  </article>
+  <article class="morceau">
+    <div class="titre"><span>Musique (2).mp3</span><span class="meta">8,43 Mio</span></div>
+    <audio controls preload="none" src="Musique%20(2).mp3"></audio>
+  </article>
+  <article class="morceau">
+    <div class="titre"><span>Musique (3).mp3</span><span class="meta">7,70 Mio</span></div>
+    <audio controls preload="none" src="Musique%20(3).mp3"></audio>
+  </article>
+  <article class="morceau">
+    <div class="titre"><span>Musique (4).mp3</span><span class="meta">4,30 Mio</span></div>
+    <audio controls preload="none" src="Musique%20(4).mp3"></audio>
+  </article>
+  <article class="morceau">
+    <div class="titre"><span>Musique (5).mp3</span><span class="meta">10,76 Mio</span></div>
+    <audio controls preload="none" src="Musique%20(5).mp3"></audio>
+  </article>
+  <article class="morceau">
+    <div class="titre"><span>Musique (6).mp3</span><span class="meta">2,19 Mio</span></div>
+    <audio controls preload="none" src="Musique%20(6).mp3"></audio>
+  </article>
+  <article class="morceau">
+    <div class="titre"><span>Musique (7).mp3</span><span class="meta">14,61 Mio</span></div>
+    <audio controls preload="none" src="Musique%20(7).mp3"></audio>
+  </article>
+</section>
+
+<footer>Musique · 7 fichiers MP3 · lecteur dédié pour persistance audio entre pages</footer>
+
+<script>
+function setPolice(v){const m={calli:"'Pinyon Script','Lucida Handwriting','Brush Script MT',cursive",serif:"Georgia,'Times New Roman',serif",sans:"'Segoe UI',Helvetica,Arial,sans-serif",mono:"Consolas,'Courier New',monospace",gothique:"'Old English Text MT','UnifrakturMaguntia',Blackletter,serif"};document.documentElement.style.setProperty('--font',m[v]||m.calli);localStorage.setItem('police',v)}
+function toggleTheme(){const c=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',c);localStorage.setItem('theme',c);document.getElementById('btnTheme').textContent=c==='dark'?'☀ Mode':'☾ Mode'}
+function ouvrirLecteur(){const w=window.open('lecteur.html','lecteurMusique','width=440,height=600,resizable=yes,scrollbars=yes');if(w)w.focus()}
+(function(){const t=localStorage.getItem('theme')||'light';document.documentElement.setAttribute('data-theme',t);document.getElementById('btnTheme').textContent=t==='dark'?'☀ Mode':'☾ Mode';const p=localStorage.getItem('police')||'calli';document.getElementById('selPolice').value=p;setPolice(p)})();
+</script>
+</body>
+</html>

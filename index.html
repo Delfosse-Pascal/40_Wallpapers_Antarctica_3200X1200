@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joaillerie — Accueil</title>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<style>
+:root{
+  --noir:#0d0d0d;--sepia:#704214;--gris:#4a4a4a;--jaune:#f5c542;--creme:#f4ecd8;--ombre:rgba(0,0,0,.45);
+  --bg:var(--creme);--fg:var(--noir);--accent:var(--sepia);--card:#fff8e7;--ligne:var(--gris);
+}
+html[data-theme="dark"]{--bg:var(--noir);--fg:var(--jaune);--accent:var(--jaune);--card:#1a1612;--ligne:var(--sepia)}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:var(--font,'Pinyon Script','Lucida Handwriting','Brush Script MT',cursive);transition:background .4s,color .4s}
+body{
+  background-image:
+    repeating-linear-gradient(0deg,transparent 0 28px,rgba(112,66,20,.06) 28px 30px),
+    radial-gradient(circle at 20% 10%,rgba(245,197,66,.08),transparent 40%),
+    radial-gradient(circle at 80% 90%,rgba(112,66,20,.1),transparent 50%);
+  min-height:100vh
+}
+.social-menu{display:flex;justify-content:center;padding:.6rem 0;background:linear-gradient(90deg,var(--noir),var(--sepia),var(--noir));border-bottom:1px solid var(--jaune)}
+.social-menu ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;justify-content:center}
+.social-menu a{color:var(--jaune);text-decoration:none;font-family:Georgia,serif;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase;border-bottom:1px dotted transparent;transition:.3s}
+.social-menu a:hover{border-bottom-color:var(--jaune);text-shadow:0 0 8px var(--jaune)}
+header{min-height:6px;background:linear-gradient(180deg,rgba(245,197,66,.15),transparent)}
+.toolbar{display:flex;justify-content:center;align-items:center;gap:.6rem;padding:.7rem;background:var(--card);border-bottom:2px solid var(--accent);position:sticky;top:0;z-index:50;flex-wrap:nowrap;overflow-x:auto}
+.toolbar button,.toolbar select{font-family:inherit;font-size:1rem;padding:.5rem 1rem;border:1px solid var(--accent);background:var(--bg);color:var(--fg);cursor:pointer;border-radius:6px;white-space:nowrap;transition:.25s}
+.toolbar button:hover{background:var(--accent);color:var(--bg);transform:translateY(-2px)}
+.btn-musique{
+  background:linear-gradient(90deg,#ff4d4d,#ff9a3c,#f5c542,#5fd35f,#3aa6ff,#9b59ff,#ff4dd2);
+  background-size:300% 100%;animation:gradflow 6s linear infinite;color:#000;font-weight:bold;border:none;text-shadow:0 1px 0 rgba(255,255,255,.5)
+}
+@keyframes gradflow{0%{background-position:0 0}100%{background-position:300% 0}}
+h1{text-align:center;font-size:3rem;margin:1.5rem 0 .3rem;color:var(--accent);text-shadow:2px 2px 0 var(--ombre)}
+.intro{max-width:780px;margin:0 auto 2rem;padding:1rem 1.5rem;text-align:center;font-family:Georgia,serif;font-size:1.05rem;line-height:1.6;background:var(--card);border-left:4px solid var(--accent);border-right:4px solid var(--accent);border-radius:4px}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;padding:2rem;max-width:1400px;margin:0 auto}
+.tuile{position:relative;background:var(--card);border:2px solid var(--accent);text-decoration:none;color:var(--fg);padding:2rem 1rem;text-align:center;font-family:Georgia,serif;font-size:1.1rem;font-weight:bold;min-height:260px;display:flex;flex-direction:column;justify-content:center;align-items:center;transition:.4s;box-shadow:0 6px 20px var(--ombre);overflow:hidden}
+.tuile:hover{transform:translateY(-6px) scale(1.03);box-shadow:0 14px 30px var(--ombre);background:var(--accent);color:var(--bg)}
+.tuile .ico{font-size:3rem;margin-bottom:.6rem;display:block}
+.tuile .meta{font-family:'Consolas',monospace;font-size:.85rem;opacity:.7;margin-top:.4rem;font-weight:normal}
+.t-rond{border-radius:50%;aspect-ratio:1}
+.t-losange{transform:rotate(45deg);aspect-ratio:1;border-radius:8px}
+.t-losange>*{transform:rotate(-45deg)}
+.t-trapeze{clip-path:polygon(15% 0,85% 0,100% 100%,0 100%);border:none;background:linear-gradient(135deg,var(--sepia),var(--jaune))}
+.t-rect{border-radius:12px}
+.t-carre{aspect-ratio:1;border-radius:4px}
+.empreintes{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 25% 25%,var(--accent) 2px,transparent 3px),radial-gradient(circle at 75% 75%,var(--accent) 2px,transparent 3px);background-size:50px 50px;opacity:.08}
+footer{text-align:center;padding:1.5rem;color:var(--gris);font-family:Georgia,serif;font-size:.85rem;border-top:1px dashed var(--accent);margin-top:2rem}
+@media(max-width:600px){h1{font-size:2rem}.grille{padding:1rem;gap:1rem}}
+</style>
+</head>
+<body>
+<nav class="social-menu">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">YouTube</a></li>
+  </ul>
+</nav>
+<header></header>
+<div class="toolbar">
+  <button class="btn-musique" onclick="ouvrirLecteur()">♪ Musique</button>
+  <select id="selPolice" onchange="setPolice(this.value)" title="Police">
+    <option value="calli">Calligraphique</option>
+    <option value="serif">Serif</option>
+    <option value="sans">Sans-Serif</option>
+    <option value="mono">Monospace</option>
+    <option value="gothique">Gothique</option>
+  </select>
+  <button onclick="location.href='index.html'">⌂ Accueil</button>
+  <button onclick="toggleTheme()" id="btnTheme">☾ Mode</button>
+</div>
+
+<div class="empreintes"></div>
+<h1>Joaillerie Artisanale</h1>
+<p class="intro">
+  Atelier numérique en clair-obscur. Pierres, fonds, partitions — pièces choisies, posées sur l'établi.
+  Cliquez une tuile pour entrer dans une section. Chaque page vit hors-ligne ; la musique poursuit son chemin
+  dans une fenêtre dédiée.
+</p>
+
+<section class="grille">
+  <a class="tuile t-rond" href="images/index.html">
+    <span><span class="ico">⬢</span>Galerie d'images<div class="meta">40 fichiers · 3200×1200</div></span>
+  </a>
+  <a class="tuile t-losange" href="thumbnails/index.html">
+    <span><span class="ico">◆</span>Miniatures<div class="meta">40 vignettes · 300×113</div></span>
+  </a>
+  <a class="tuile t-trapeze" href="musique/index.html">
+    <span><span class="ico">♫</span>Musique<div class="meta">7 morceaux · MP3</div></span>
+  </a>
+</section>
+
+<footer>Site statique local · Pascal Delfosse · Mode hors-ligne pleinement fonctionnel</footer>
+
+<script>
+function setPolice(v){
+  const m={calli:"'Pinyon Script','Lucida Handwriting','Brush Script MT',cursive",serif:"Georgia,'Times New Roman',serif",sans:"'Segoe UI',Helvetica,Arial,sans-serif",mono:"Consolas,'Courier New',monospace",gothique:"'Old English Text MT','UnifrakturMaguntia',Blackletter,serif"};
+  document.documentElement.style.setProperty('--font',m[v]||m.calli);
+  localStorage.setItem('police',v);
+}
+function toggleTheme(){
+  const cur=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+  document.documentElement.setAttribute('data-theme',cur);
+  localStorage.setItem('theme',cur);
+  document.getElementById('btnTheme').textContent=cur==='dark'?'☀ Mode':'☾ Mode';
+}
+function ouvrirLecteur(){
+  const w=window.open('musique/lecteur.html','lecteurMusique','width=440,height=600,resizable=yes,scrollbars=yes');
+  if(w) w.focus();
+}
+(function init(){
+  const t=localStorage.getItem('theme')||'light';
+  document.documentElement.setAttribute('data-theme',t);
+  document.getElementById('btnTheme').textContent=t==='dark'?'☀ Mode':'☾ Mode';
+  const p=localStorage.getItem('police')||'calli';
+  document.getElementById('selPolice').value=p;
+  setPolice(p);
+})();
+</script>
+</body>
+</html>
